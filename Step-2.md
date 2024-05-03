@@ -5,7 +5,7 @@ E.g. for "Hello, people!" and "e" it will produce:
 ```
 a: 0
 ..
-l: 2
+l: 1
 o: 1
 ```
 
