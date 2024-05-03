@@ -1,0 +1,3 @@
+Modify previous program in the way that it will generate a text (up to 200 characters long) in such way that next character will be the character with the most count of the current one, starting with input letter. If there are several letters with same count, it can choose any of them. If there is no such next letter, program finishes. 
+
+For example, given text "Hello, people!" and initial letter  "e" it _can_ generate "elelelel...."
