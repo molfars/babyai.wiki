@@ -3,10 +3,10 @@ Create a program that will parse text file (~1.5mb-5mb) and provide a table of s
 So given text 'Hello, my name is Valentyn` it will produce
 
 ```
-a: 1
+a: 2
 b: 0
 ...
-e: 3
+e: 2
 h: 1
 ```
 
